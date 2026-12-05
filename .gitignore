@@ -1,0 +1,7 @@
+~$*.xlsx
+data/*.csv
+data/*.xls
+__pycache__/
+*.pyc
+.DS_Store
+data/*.csv
