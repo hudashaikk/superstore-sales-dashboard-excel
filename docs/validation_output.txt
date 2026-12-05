@@ -1,0 +1,90 @@
+Rows: 9,994 | bad order dates: 0 | duplicate rows: 0
+
+=== HEADLINE KPIs ===
+Total sales    : 2,297,200.86
+Total profit   : 286,397.02
+Profit margin  : 12.47%
+Total quantity : 37,873
+Orders         : 5,009
+Customers      : 793
+Avg order value: 458.61
+
+=== BY YEAR ===
+          sales    profit  orders  margin_pct
+year                                         
+2014  484247.50  49543.97     969       10.23
+2015  470532.51  61618.60    1038       13.10
+2016  609205.60  81795.17    1315       13.43
+2017  733215.26  93439.27    1687       12.74
+
+=== BY CATEGORY ===
+                     sales     profit  orders  margin_pct
+category                                                 
+Technology       836154.03  145454.95    1544       17.40
+Furniture        741999.80   18451.27    1764        2.49
+Office Supplies  719047.03  122490.80    3742       17.04
+
+=== BY SUB-CATEGORY (sorted by profit, worst first) ===
+                                  sales    profit  orders  margin_pct
+category        sub_category                                         
+Furniture       Tables        206965.53 -17725.48     307       -8.56
+                Bookcases     114880.00  -3472.56     224       -3.02
+Office Supplies Supplies       46673.54  -1189.10     187       -2.55
+                Fasteners       3024.28    949.52     215       31.40
+Technology      Machines      189238.63   3384.76     112        1.79
+Office Supplies Labels         12486.31   5546.25     346       44.42
+                Art            27118.79   6527.79     731       24.07
+                Envelopes      16476.40   6964.18     249       42.27
+Furniture       Furnishings    91705.16  13059.14     877       14.24
+Office Supplies Appliances    107532.16  18138.01     451       16.87
+                Storage       223843.61  21278.83     777        9.51
+Furniture       Chairs        328449.10  26590.17     576        8.10
+Office Supplies Binders       203412.73  30221.76    1316       14.86
+                Paper          78479.21  34053.57    1191       43.39
+Technology      Accessories   167380.32  41936.64     718       25.05
+                Phones        330007.05  44515.73     814       13.49
+                Copiers       149528.03  55617.82      68       37.20
+
+=== BY REGION ===
+             sales     profit  orders  margin_pct
+region                                           
+West     725457.82  108418.45    1611       14.94
+East     678781.24   91522.78    1401       13.48
+Central  501239.89   39706.36    1175        7.92
+South    391721.90   46749.43     822       11.93
+
+=== BY SEGMENT ===
+                  sales     profit  orders  margin_pct
+segment                                               
+Consumer     1161401.34  134119.21    2586       11.55
+Corporate     706146.37   91979.13    1514       13.03
+Home Office   429653.15   60298.68     909       14.03
+
+=== TOP 10 STATES BY SALES ===
+                  sales    profit  orders  margin_pct
+state                                                
+California    457687.63  76381.39    1021       16.69
+New York      310876.27  74038.55     562       23.82
+Texas         170188.05 -25729.36     487      -15.12
+Washington    138641.27  33402.65     256       24.09
+Pennsylvania  116511.91 -15559.96     288      -13.35
+Florida        89473.71  -3399.30     200       -3.80
+Illinois       80166.10 -12607.89     276      -15.73
+Ohio           78258.14 -16971.38     236      -21.69
+Michigan       76269.61  24463.19     117       32.07
+Virginia       70636.72  18597.95     115       26.33
+
+=== DISCOUNT BAND vs PROFIT ===
+                         sales     profit  orders  margin_pct
+discount_band                                                
+1. No discount      1087908.47  320987.60    2644       29.51
+2. Low (up to 20%)   846522.24  100785.47    2507       11.91
+3. Medium (21-40%)   234137.90  -35817.47     400      -15.30
+4. High (over 40%)   128632.25  -99558.59     737      -77.40
+
+=== AVERAGE SHIP DAYS BY SHIP MODE ===
+ship_mode
+Same Day          0.04
+First Class       2.18
+Second Class      3.24
+Standard Class    5.01
